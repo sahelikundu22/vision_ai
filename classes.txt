@@ -1,0 +1,12 @@
+TV
+bed
+box
+chair
+door
+dustbin
+person
+stair-down
+stair-up
+stand-fan
+table
+window
